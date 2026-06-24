@@ -27,3 +27,4 @@ C:\Users\antot\OneDrive\Documentos\facultad\Programación III\Proyectos\2do-parc
 C:\Users\antot\OneDrive\Documentos\facultad\Programación III\Proyectos\2do-parcial-simulador-dron\obj\Debug\net10.0\2do-parcial-simulador-dron.pdb
 C:\Users\antot\OneDrive\Documentos\facultad\Programación III\Proyectos\2do-parcial-simulador-dron\obj\Debug\net10.0\2do-parcial-simulador-dron.genruntimeconfig.cache
 C:\Users\antot\OneDrive\Documentos\facultad\Programación III\Proyectos\2do-parcial-simulador-dron\obj\Debug\net10.0\ref\2do-parcial-simulador-dron.dll
+C:\Users\antot\OneDrive\Documentos\facultad\Programación III\Proyectos\2do-parcial-simulador-dron\obj\Debug\net10.0\2do-parcial-simulador-dron.sourcelink.json
